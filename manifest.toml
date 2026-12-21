@@ -7,7 +7,7 @@ name = "Jitsi Meet"
 description.en = "Video conferencing web application"
 description.fr = "Application web de conférence vidéo"
 
-version = "2.0.11509~ynh1"
+version = "2.0.11653~ynh1"
 
 maintainers = []
 
@@ -42,37 +42,37 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
     [resources.sources.jitsi-meet-web]
-    url = "https://download.jitsi.org/stable/jitsi-meet-web_1.0.9644-1_all.deb"
-    sha256 = "9f6a2d486922a386cca16e2a5e6a74e9ca95a575488d9ea8d462f3cc4b15e603"
+    url = "https://download.jitsi.org/stable/jitsi-meet-web_1.0.9754-1_all.deb"
+    sha256 = "9dc4378207581b1b786020addd85154f96056e46065973540b3e1f52053b1c11"
     format = "whatever"
     extract = false
     rename = "jitsi-meet-web.deb"
 
     [resources.sources.jitsi-sctp]
-    url = "https://github.com/sctplab/usrsctp/archive/c625e21950600460cb5c6075616eb1622df2b06a.zip"
-    sha256 = "e69793c4e68f5cbd15deef9f22c8027da2fb384c7ee76f096007b2f7e0ff0c05"
+    url = "https://github.com/sctplab/usrsctp/archive/c8aebc95f877c7d506942d84b40e3ae6e5cfc9c7.zip"
+    sha256 = "4c3f579d98e5ced8ced59aef370babf6e75cc28a7595557d91c1513147968762"
 
     [resources.sources.jitsi-jicofo]
-    url = "https://download.jitsi.org/stable/jicofo_1.0-1233-1_all.deb"
-    sha256 = "fed5b3cc175c55ad460bf8c33e6c01e21f4a3c3b6788cc43610cfc004c9bd7e4"
+    url = "https://download.jitsi.org/stable/jicofo_1.0-1251-1_all.deb"
+    sha256 = "af8b281f52679eb3af4f28b6cc2dcbc92242170a9d50fd4984df6567722c7557"
     format = "whatever"
     extract = false
     rename = "jitsi-jicofo.deb"
 
     [resources.sources.jitsi-videobridge]
-    url = "https://download.jitsi.org/stable/jitsi-videobridge2_2.3-358-gf8efaa72c-1_all.deb"
-    sha256 = "cb69e8a1f582284f9d57951cc0f336e0e2ab1a0b4f396b6ed8b3576bea41c38c"
+    url = "https://download.jitsi.org/stable/jitsi-videobridge2_2.3-388-g12f06af94-1_all.deb"
+    sha256 = "216e05869d34243391ac6d958d046567c2f1bc9b89fb7fd2824a6f6c452fecca"
     format = "whatever"
     extract = false
     rename = "jitsi-videobridge.deb"
 
     [resources.sources.usrsctp]
-    url = "https://github.com/sctplab/usrsctp/archive/c625e21950600460cb5c6075616eb1622df2b06a.zip"
-    sha256 = "e69793c4e68f5cbd15deef9f22c8027da2fb384c7ee76f096007b2f7e0ff0c05"
+    url = "https://github.com/sctplab/usrsctp/archive/c8aebc95f877c7d506942d84b40e3ae6e5cfc9c7.zip"
+    sha256 = "4c3f579d98e5ced8ced59aef370babf6e75cc28a7595557d91c1513147968762"
 
     [resources.sources.jitsi-meet-prosody]
-    url = "https://download.jitsi.org/stable/jitsi-meet-prosody_1.0.9644-1_all.deb"
-    sha256 = "7306cb96de0679aeb6ca3d7eecca2949a79a98bee13049536c94716b07d4c221"
+    url = "https://download.jitsi.org/stable/jitsi-meet-prosody_1.0.9754-1_all.deb"
+    sha256 = "747d1f02deec3a600d183840487b5a729ac8fdf08bf3e1accd20040a5d4123ed"
     format = "whatever"
     extract = false
     rename = "jitsi-meet-prosody.deb"
